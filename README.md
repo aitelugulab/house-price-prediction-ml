@@ -17,6 +17,7 @@ This is a simple Machine Learning project using Linear Regression.
 ```bash
 pip install pandas scikit-learn
 python main.py
+```
 
 💻 Sample Input
 
