@@ -22,7 +22,9 @@ python main.py
 💻 Sample Input
 
 Enter area (sq ft): 1800
+
 Enter number of bedrooms: 3
+
 Enter design (Basic/Premium): Premium
 
 📈 Sample Output
